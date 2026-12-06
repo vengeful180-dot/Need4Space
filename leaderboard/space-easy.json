@@ -555,10 +555,25 @@
         "points": 20,
         "recordedAt": "2026-10-23T12:13:53.406Z",
         "runId": "37750176-3954-40fd-93bb-f4e8c698a6c2"
+      },
+      {
+        "map": "space",
+        "difficulty": "easy",
+        "name": "Lior",
+        "totalMs": 364408,
+        "bestLapMs": 117983,
+        "lapsMs": [
+          122567,
+          123858,
+          117983
+        ],
+        "points": 18,
+        "recordedAt": "2026-12-06T12:25:45.937Z",
+        "runId": "1972d71b-b4b0-4214-8b1b-ba3e84a89882"
       }
     ]
   },
-  "updatedAt": "2026-11-18T03:54:05.086Z",
+  "updatedAt": "2026-12-06T12:25:45.937Z",
   "submissions": {
     "space:easy": {
       "legacy:263808:88842:87000:87967:74": "V3ngeful",
@@ -603,7 +618,8 @@
       "34e21a66-ef97-4134-882e-69678d64aa0c": "testtest",
       "54dafde2-56a9-4944-8350-03e6cac23d6b": "3d",
       "c33bdb95-6107-4b20-bd76-49df432647df": "Rockstar North",
-      "d7d2b4c2-48eb-4fad-8a5a-d525a7ff2dbb": "Rockstar North"
+      "d7d2b4c2-48eb-4fad-8a5a-d525a7ff2dbb": "Rockstar North",
+      "1972d71b-b4b0-4214-8b1b-ba3e84a89882": "Lior"
     }
   }
 }
